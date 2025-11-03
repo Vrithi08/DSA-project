@@ -1,34 +1,23 @@
-# DSA Project — Phishing Detection (Python)
+# DSA Project - Phishing Detection
 
-This repository contains a Python prototype that demonstrates detection and prioritization of potential phishing threats using Trie and Graph data structures. The main script, `DSA.py`, includes components to detect suspicious emails and keywords, analyze URL relationships, categorize threats, prioritize them, and produce a simple threat report.
+This repository contains a small Python project that demonstrates simple phishing detection techniques using Trie and Graph data structures, plus a max-heap priority queue for threat prioritization.
 
-## What is included
+## Contents
+- `DSA.py` — Main script implementing Trie, Graph, categorization, priority queue, and a small example run.
 
-- `DSA.py` — The main Python script (copied from your workspace).
-- `README.md` — This file.
-- `.gitignore` — Standard Python ignores.
-
-## Requirements
-
-- Python 3.8+ (tested with 3.8–3.11)
-
-## Run
-
-1. Open a terminal in the project folder.
-2. (Optional) Create and activate a virtual environment.
-3. Run:
+## How to run
+1. Make sure you have Python 3.8+ installed.
+2. From PowerShell, run:
 
 ```powershell
 python DSA.py
 ```
 
-You should see a printed threat report and suspicious links, as implemented in the script.
+This will run the script's example and print a generated threat report.
 
 ## Notes
-
-- This repository is a single-file prototype; if you want, I can split functionality into modules and add tests.
-- To push to a remote Git host (GitHub/GitLab), provide the remote repository URL and I'll add the remote and push the initial commit for you.
+- This is an educational/demo script. Do not run with real email data without proper sanitization and testing.
+- Consider creating a virtual environment before running.
 
 ## License
-
-Specify a license if you want this published (MIT, Apache-2.0, etc.).
+MIT
